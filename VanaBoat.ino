@@ -5,8 +5,8 @@
 // ================================================================
 // KONFIGURASI WI-FI MODE STATION (STA)
 // ================================================================
-const char* ssid     = "VANABOT";
-const char* password = "00000000";
+const char* ssid     = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 WebServer server(80);
 
